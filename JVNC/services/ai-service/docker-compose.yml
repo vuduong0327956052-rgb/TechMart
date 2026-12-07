@@ -1,0 +1,10 @@
+services:
+  ai-service:
+    build: .
+    ports:
+      - "8085:8085"
+    env_file: .env
+    volumes:
+      - ./data/phones_spec.json:/srv/data/phones_spec.json
+      - ./data/feedback.jsonl:/srv/data/feedback.jsonl
+    command: ["java", "-Dfile.encoding=UTF-8", "-cp", "out", "app.main"]

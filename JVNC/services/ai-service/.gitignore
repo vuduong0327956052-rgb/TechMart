@@ -1,0 +1,8 @@
+# Java build output
+out/
+*.class
+
+# Local environment & IDE files
+.env
+.idea/
+*.iml
